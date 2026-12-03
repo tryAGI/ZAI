@@ -11,65 +11,41 @@ namespace ZAI
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
         Converters = new global::System.Type[]
         {
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestModelJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestModelJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestModelNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestModelNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageUserMessageRoleJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageUserMessageRoleJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageUserMessageRoleNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageUserMessageRoleNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageSystemMessageRoleJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageSystemMessageRoleJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageSystemMessageRoleNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageSystemMessageRoleNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageAssistantMessageRoleJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageAssistantMessageRoleJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageAssistantMessageRoleNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageAssistantMessageRoleNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageAssistantMessageToolCallTypeJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageAssistantMessageToolCallTypeJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageAssistantMessageToolCallTypeNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageAssistantMessageToolCallTypeNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageToolMessageRoleJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageToolMessageRoleJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestMessageToolMessageRoleNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestMessageToolMessageRoleNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestReasoningEffortJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestReasoningEffortJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestReasoningEffortNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestReasoningEffortNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestToolChoiceJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestToolChoiceJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestToolChoiceNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestToolChoiceNullableJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestResponseFormatTypeJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestResponseFormatTypeJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.ChatCompletionTextRequestResponseFormatTypeNullableJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestModelJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestModelNullableJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestMessageUserMessageRoleJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestMessageUserMessageRoleNullableJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestMessageSystemMessageRoleJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestMessageSystemMessageRoleNullableJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestMessageAssistantMessageRoleJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestMessageAssistantMessageRoleNullableJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestReasoningEffortJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestReasoningEffortNullableJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestToolChoiceJsonConverter),
-
-            typeof(global::ZAI.JsonConverters.ChatCompletionVisionRequestToolChoiceNullableJsonConverter),
+            typeof(global::ZAI.JsonConverters.ChatCompletionLanguageRequestResponseFormatTypeNullableJsonConverter),
 
             typeof(global::ZAI.JsonConverters.VisionMultimodalContentItemTextTypeJsonConverter),
 
@@ -285,13 +261,11 @@ namespace ZAI
 
             typeof(global::ZAI.JsonConverters.SpecialEffectsVideosAgentResponseJsonConverter),
 
-            typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::ZAI.ChatCompletionTextRequestMessageUserMessage, global::ZAI.ChatCompletionTextRequestMessageSystemMessage, global::ZAI.ChatCompletionTextRequestMessageAssistantMessage, global::ZAI.ChatCompletionTextRequestMessageToolMessage>),
-
-            typeof(global::ZAI.JsonConverters.AnyOfJsonConverter<global::ZAI.FunctionToolSchema, global::ZAI.RetrievalToolSchema, global::ZAI.WebSearchToolSchema>),
-
-            typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::ZAI.ChatCompletionVisionRequestMessageUserMessage, global::ZAI.ChatCompletionVisionRequestMessageSystemMessage, global::ZAI.ChatCompletionVisionRequestMessageAssistantMessage>),
+            typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::ZAI.ChatCompletionLanguageRequestMessageUserMessage, global::ZAI.ChatCompletionLanguageRequestMessageSystemMessage, global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessage, global::ZAI.ChatCompletionLanguageRequestMessageToolMessage>),
 
             typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::ZAI.VisionMultimodalContentItem>, string>),
+
+            typeof(global::ZAI.JsonConverters.AnyOfJsonConverter<global::ZAI.FunctionToolSchema, global::ZAI.RetrievalToolSchema, global::ZAI.WebSearchToolSchema>),
 
             typeof(global::ZAI.JsonConverters.OneOfJsonConverter<string, byte[]>),
 
@@ -300,8 +274,6 @@ namespace ZAI
             typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::System.Collections.Generic.IList<global::ZAI.VisionMultimodalContentItem>, string>),
 
             typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::ZAI.SpecialEffectsVideosAgentRequestMessageContentItemText, global::ZAI.SpecialEffectsVideosAgentRequestMessageContentItemImageUrl>),
-
-            typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::ZAI.ChatCompletionTextRequest, global::ZAI.ChatCompletionVisionRequest>),
 
             typeof(global::ZAI.JsonConverters.OneOfJsonConverter<global::ZAI.TranslationAgentRequest, global::ZAI.SpecialEffectsVideosAgentRequest, global::ZAI.GlmSlideAgentRequest>),
 
@@ -328,50 +300,37 @@ namespace ZAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::ZAI.ReaderResponseReaderResultExternalStylesheet2>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ReaderResponseReaderResultExternalStylesheet2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ReaderResponseReaderResultMetadata))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestModel), TypeInfoPropertyName = "ChatCompletionTextRequestModel2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.OneOf<global::ZAI.ChatCompletionTextRequestMessageUserMessage, global::ZAI.ChatCompletionTextRequestMessageSystemMessage, global::ZAI.ChatCompletionTextRequestMessageAssistantMessage, global::ZAI.ChatCompletionTextRequestMessageToolMessage>>), TypeInfoPropertyName = "ChatCompletionTextRequestMessageToolMessage_1a9d2a0bae4c7122")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.ChatCompletionTextRequestMessageUserMessage, global::ZAI.ChatCompletionTextRequestMessageSystemMessage, global::ZAI.ChatCompletionTextRequestMessageAssistantMessage, global::ZAI.ChatCompletionTextRequestMessageToolMessage>), TypeInfoPropertyName = "ChatCompletionTextRequestMessageToolMessage_8827038a395281e8")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageUserMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageUserMessageRole), TypeInfoPropertyName = "ChatCompletionTextRequestMessageUserMessageRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageSystemMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageSystemMessageRole), TypeInfoPropertyName = "ChatCompletionTextRequestMessageSystemMessageRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageAssistantMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageAssistantMessageRole), TypeInfoPropertyName = "ChatCompletionTextRequestMessageAssistantMessageRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.ChatCompletionTextRequestMessageAssistantMessageToolCall>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageAssistantMessageToolCall))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageAssistantMessageToolCallType), TypeInfoPropertyName = "ChatCompletionTextRequestMessageAssistantMessageToolCallType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageAssistantMessageToolCallFunction))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageToolMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestMessageToolMessageRole), TypeInfoPropertyName = "ChatCompletionTextRequestMessageToolMessageRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestModel), TypeInfoPropertyName = "ChatCompletionLanguageRequestModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.OneOf<global::ZAI.ChatCompletionLanguageRequestMessageUserMessage, global::ZAI.ChatCompletionLanguageRequestMessageSystemMessage, global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessage, global::ZAI.ChatCompletionLanguageRequestMessageToolMessage>>), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageToolMessage_9e872b76c9946b1b")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.ChatCompletionLanguageRequestMessageUserMessage, global::ZAI.ChatCompletionLanguageRequestMessageSystemMessage, global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessage, global::ZAI.ChatCompletionLanguageRequestMessageToolMessage>), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageToolMessage_2cc699007595a579")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageUserMessage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageUserMessageRole), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageUserMessageRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::System.Collections.Generic.IList<global::ZAI.VisionMultimodalContentItem>, string>), TypeInfoPropertyName = "OneOfIListVisionMultimodalContentItemString2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.VisionMultimodalContentItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.VisionMultimodalContentItem), TypeInfoPropertyName = "VisionMultimodalContentItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageSystemMessage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageSystemMessageRole), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageSystemMessageRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessageRole), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageAssistantMessageRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessageToolCall>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessageToolCall))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessageToolCallType), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageAssistantMessageToolCallType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessageToolCallFunction))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageToolMessage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestMessageToolMessageRole), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageToolMessageRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatThinking))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestReasoningEffort), TypeInfoPropertyName = "ChatCompletionTextRequestReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestReasoningEffort), TypeInfoPropertyName = "ChatCompletionLanguageRequestReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(float))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.AnyOf<global::ZAI.FunctionToolSchema, global::ZAI.RetrievalToolSchema, global::ZAI.WebSearchToolSchema>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.AnyOf<global::ZAI.FunctionToolSchema, global::ZAI.RetrievalToolSchema, global::ZAI.WebSearchToolSchema>), TypeInfoPropertyName = "AnyOfFunctionToolSchemaRetrievalToolSchemaWebSearchToolSchema2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.FunctionToolSchema))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.RetrievalToolSchema))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.WebSearchToolSchema))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestToolChoice), TypeInfoPropertyName = "ChatCompletionTextRequestToolChoice2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestToolChoice), TypeInfoPropertyName = "ChatCompletionLanguageRequestToolChoice2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestResponseFormat))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionTextRequestResponseFormatType), TypeInfoPropertyName = "ChatCompletionTextRequestResponseFormatType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestModel), TypeInfoPropertyName = "ChatCompletionVisionRequestModel2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.OneOf<global::ZAI.ChatCompletionVisionRequestMessageUserMessage, global::ZAI.ChatCompletionVisionRequestMessageSystemMessage, global::ZAI.ChatCompletionVisionRequestMessageAssistantMessage>>), TypeInfoPropertyName = "ChatCompletionVisionRequestMessageAssistantMessage_51f64b6599c045a3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.ChatCompletionVisionRequestMessageUserMessage, global::ZAI.ChatCompletionVisionRequestMessageSystemMessage, global::ZAI.ChatCompletionVisionRequestMessageAssistantMessage>), TypeInfoPropertyName = "ChatCompletionVisionRequestMessageAssistantMessage_02bf85c1293edabd")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestMessageUserMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestMessageUserMessageRole), TypeInfoPropertyName = "ChatCompletionVisionRequestMessageUserMessageRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::System.Collections.Generic.IList<global::ZAI.VisionMultimodalContentItem>, string>), TypeInfoPropertyName = "OneOfIListVisionMultimodalContentItemString2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.VisionMultimodalContentItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.VisionMultimodalContentItem), TypeInfoPropertyName = "VisionMultimodalContentItem2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestMessageSystemMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestMessageSystemMessageRole), TypeInfoPropertyName = "ChatCompletionVisionRequestMessageSystemMessageRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestMessageAssistantMessage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestMessageAssistantMessageRole), TypeInfoPropertyName = "ChatCompletionVisionRequestMessageAssistantMessageRole2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestReasoningEffort), TypeInfoPropertyName = "ChatCompletionVisionRequestReasoningEffort2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.FunctionToolSchema>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionVisionRequestToolChoice), TypeInfoPropertyName = "ChatCompletionVisionRequestToolChoice2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestResponseFormat))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.ChatCompletionLanguageRequestResponseFormatType), TypeInfoPropertyName = "ChatCompletionLanguageRequestResponseFormatType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.VisionMultimodalContentItemText))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.VisionMultimodalContentItemTextType), TypeInfoPropertyName = "VisionMultimodalContentItemTextType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.VisionMultimodalContentItemImage))]
@@ -452,6 +411,7 @@ namespace ZAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.TokenizerRequestMessageSystemMessageRole), TypeInfoPropertyName = "TokenizerRequestMessageSystemMessageRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.TokenizerRequestMessageAssistantMessage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.TokenizerRequestMessageAssistantMessageRole), TypeInfoPropertyName = "TokenizerRequestMessageAssistantMessageRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::ZAI.FunctionToolSchema>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.TokenizerResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.TokenizerResponseUsage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.WebSearchRequest))]
@@ -551,7 +511,6 @@ namespace ZAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.UnauthorizedData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.NotFoundData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.Error))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.ChatCompletionTextRequest, global::ZAI.ChatCompletionVisionRequest>), TypeInfoPropertyName = "OneOfChatCompletionTextRequestChatCompletionVisionRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.CreatePaasV4FilesRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.CreatePaasV4FilesRequestPurpose), TypeInfoPropertyName = "CreatePaasV4FilesRequestPurpose2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.TranslationAgentRequest, global::ZAI.SpecialEffectsVideosAgentRequest, global::ZAI.GlmSlideAgentRequest>), TypeInfoPropertyName = "OneOfTranslationAgentRequestSpecialEffectsVideosAgentRequestGlmSlideAgentRequest2")]
@@ -566,18 +525,15 @@ namespace ZAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.CreatePaasV4FilesResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.TranslationAgentResponse, global::ZAI.SpecialEffectsVideosAgentResponse?, global::ZAI.GlmSlideAgentResponse>), TypeInfoPropertyName = "OneOfTranslationAgentResponseSpecialEffectsVideosAgentResponseGlmSlideAgentResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.Error, global::ZAI.SpecialEffectsVideosAgentError>), TypeInfoPropertyName = "OneOfErrorSpecialEffectsVideosAgentError2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.ChatCompletionTextRequestMessageUserMessage, global::ZAI.ChatCompletionTextRequestMessageSystemMessage, global::ZAI.ChatCompletionTextRequestMessageAssistantMessage, global::ZAI.ChatCompletionTextRequestMessageToolMessage>?), TypeInfoPropertyName = "ChatCompletionTextRequestMessageToolMessage_9a4891dcac3e71ad")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.ChatCompletionVisionRequestMessageUserMessage, global::ZAI.ChatCompletionVisionRequestMessageSystemMessage, global::ZAI.ChatCompletionVisionRequestMessageAssistantMessage>?), TypeInfoPropertyName = "ChatCompletionVisionRequestMessageAssistantMessage_51e5b68790c6bf6d")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.ChatCompletionLanguageRequestMessageUserMessage, global::ZAI.ChatCompletionLanguageRequestMessageSystemMessage, global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessage, global::ZAI.ChatCompletionLanguageRequestMessageToolMessage>?), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageToolMessage_eaac1b9b9677a876")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.TokenizerRequestMessageUserMessage, global::ZAI.TokenizerRequestMessageSystemMessage, global::ZAI.TokenizerRequestMessageAssistantMessage>?), TypeInfoPropertyName = "TokenizerRequestMessageAssistantMessage_e137f001fef9025b")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::ZAI.SpecialEffectsVideosAgentRequestMessageContentItemText, global::ZAI.SpecialEffectsVideosAgentRequestMessageContentItemImageUrl>?), TypeInfoPropertyName = "SpecialEffectsVideosAgentRequestMessageContentItemImageUrl_18cc3b2916008645")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.OneOf<global::ZAI.ChatCompletionTextRequestMessageUserMessage, global::ZAI.ChatCompletionTextRequestMessageSystemMessage, global::ZAI.ChatCompletionTextRequestMessageAssistantMessage, global::ZAI.ChatCompletionTextRequestMessageToolMessage>>), TypeInfoPropertyName = "ChatCompletionTextRequestMessageToolMessage_d0ac140de832b39e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.ChatCompletionTextRequestMessageAssistantMessageToolCall>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.AnyOf<global::ZAI.FunctionToolSchema, global::ZAI.RetrievalToolSchema, global::ZAI.WebSearchToolSchema>>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.OneOf<global::ZAI.ChatCompletionVisionRequestMessageUserMessage, global::ZAI.ChatCompletionVisionRequestMessageSystemMessage, global::ZAI.ChatCompletionVisionRequestMessageAssistantMessage>>), TypeInfoPropertyName = "ChatCompletionVisionRequestMessageAssistantMessage_f4b3b8725743f573")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.OneOf<global::ZAI.ChatCompletionLanguageRequestMessageUserMessage, global::ZAI.ChatCompletionLanguageRequestMessageSystemMessage, global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessage, global::ZAI.ChatCompletionLanguageRequestMessageToolMessage>>), TypeInfoPropertyName = "ChatCompletionLanguageRequestMessageToolMessage_a749a7fb54cc4f70")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::ZAI.OneOf<global::System.Collections.Generic.List<global::ZAI.VisionMultimodalContentItem>, string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.VisionMultimodalContentItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.FunctionToolSchema>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.ChatCompletionLanguageRequestMessageAssistantMessageToolCall>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.AnyOf<global::ZAI.FunctionToolSchema, global::ZAI.RetrievalToolSchema, global::ZAI.WebSearchToolSchema>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.ChatCompletionResponseChoice>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.WebSearchObjectResponse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.ChatCompletionResponseMessageToolCall>))]
@@ -587,6 +543,7 @@ namespace ZAI
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.ImageGenerationResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.ImageGenerationResponseContentFilterItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.OneOf<global::ZAI.TokenizerRequestMessageUserMessage, global::ZAI.TokenizerRequestMessageSystemMessage, global::ZAI.TokenizerRequestMessageAssistantMessage>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.FunctionToolSchema>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.TranslationAgentRequestMessage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.TranslationAgentRequestMessageContentItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::ZAI.TranslationAgentResponseChoice>))]
